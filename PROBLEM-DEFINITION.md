@@ -35,6 +35,7 @@ _step 1:_ Prepare list of design objectives
 |**04**|Machine should function for atleast 2 hours|
 
 
+
 _**Problem definition version 1.1 :-**_ Design a semi-automatic seed ball making machine which is able to produce 5 balls per minute , it should be portable and user friendly .
 
 ## 1.4 Identify constraints 
@@ -48,6 +49,9 @@ _step 1:_ Prepare a list of design constraints
 |**04**|The machine should work for 2 hours continuously |
 |**05**|Cost of the machine should be within Rs.4000.|
 |**06**|Should be able to hold 10 to 20 balls in palm|
+
+
+
 _**Problem definition version 1.2 :-**_ Design a semi-automatic seed ball making machine which is able to produce 5 seed balls per minute.
 Machine should not exceed the volume of 5 cubic ft,should be able to make 5 seed balls per minute ,budget to build should not exceed Rs.4000 and it should work for 2 hours continuously 
 
@@ -61,7 +65,11 @@ _Step 1:_ Prepare a list of design functions
 |**03**|Indicate that the process has been completed to the user|
 |**04**|Store the seed balls in a container|
 |**05**|Indicate the presence of seed balls in container|
-_**Problem definition version 1.3 :-**_ Design a semi-automatic seed ball making machine which is able to produce 5 seed balls per minute.Machine should indicate the user after detecting the materials and then should start making the seed balls and should store the seed balls. 
+
+
+
+_**Problem definition version 1.3 :-**_ Design a semi-automatic seed ball making machine which is able to produce 5 seed balls per minute.
+Machine should not exceed the volume of 5 cubic ft,should be able to make 5 seed balls per minute ,budget to build should not exceed Rs.4000 and it should work for 2 hours continuously . Machine should indicate the user after detecting the materials and then should start making the seed balls and should store the seed balls.
 
 
 
